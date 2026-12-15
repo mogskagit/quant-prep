@@ -1,1 +1,2 @@
 # quant-prep
+# this is my database to learn quant. I have made this on github so that I can track my daily progress and hold myself accoutnable. The same can be viewed by anyone on the internet including my future employer, and hope this serves as a testament to my dedication and consistency.
