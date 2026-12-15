@@ -1,2 +1,14 @@
 # quant-prep
-# this is my database to learn quant. I have made this on github so that I can track my daily progress and hold myself accoutnable. The same can be viewed by anyone on the internet including my future employer, and hope this serves as a testament to my dedication and consistency.
+
+My public learning log for quantitative finance. I'm building skills in probability, python and markets, and committing daily progress here to stay accountable.
+
+**Goal:** be ready for graduate quant roles by Q12027.
+
+## Contents
+- `projects/`: Python projects (yield curve tool, factor backtest)
+- `probability/`: problems solved analytically and checked with Monte Carlo simulation
+- `log/`: daily notes on what I studied and learned
+- `reading.md`: books and courses, with notes
+
+## Progress
+- 15 Dec 2026: repo set up
