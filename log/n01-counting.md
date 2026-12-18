@@ -58,13 +58,13 @@ A random 5 card poker hand is dealt from a standard deck of cards. Find the prob
 
 **(a)** A flush (all 5 cards being of the same suit; do not count a royal flush, which is a flush with an Ace, King, Queen, Jack, and 10)
 
-**Answer:**
+**Answer:** Total possible outcomes - $\binom{52}{5}$; No. of favourable outcomes - $4.(\binom{13}{5}-1)$
 
 
 
 **(b)** Two pair (e.g., two 3's, two 7's, and an Ace)
 
-**Answer:**
+**Answer:** Total possible outcomes - $\binom{52}{5}$; No. of favourable outcomes - $\binom{13}{2}.\binom{4}{2}.\binom{4}{2}.44$
 
 
 
@@ -72,13 +72,13 @@ A random 5 card poker hand is dealt from a standard deck of cards. Find the prob
 
 **(a)** How many paths are there from the point $(0,0)$ to the point $(110,111)$ in the plane such that each step either consists of going one unit up or one unit to the right?
 
-**Answer:**
+**Answer:** Total rows is 110 and total columns is 111 to move, thus total moves is 221. We need to find unique set of 110 moves. $\binom{221}{110}$
 
 
 
 **(b)** How many paths are there from $(0,0)$ to $(210,211)$, where each step consists of going one unit up or one unit to the right, and the path has to go through $(110,111)$?
 
-**Answer:**
+**Answer:** Same as above, to add we need to add a 100 more paths thus $\binom{221}{110}.\binom{200}{100}$
 
 
 
